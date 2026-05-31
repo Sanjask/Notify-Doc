@@ -1,6 +1,6 @@
 # Notify
 
-[![CI](https://github.com/Sanjask/Notify/actions/workflows/ci.yml/badge.svg)](https://github.com/Sanjask/Notify/actions/workflows/ci.yml)
+[![CI](https://github.com/Sanjask/Notify-Doc/actions/workflows/ci.yml/badge.svg)](https://github.com/Sanjask/Notify-Doc/actions/workflows/ci.yml)
 
 A real-time collaborative note editor — a small-scale Google Docs clone.
 Multiple users edit the same document at the same time, see each other's
@@ -69,8 +69,8 @@ psql -d postgres -c "ALTER USER notify WITH PASSWORD 'notify';"
 Then clone, configure, and run:
 
 ```bash
-git clone https://github.com/Sanjask/Notify.git
-cd Notify
+git clone https://github.com/Sanjask/Notify-Doc.git
+cd Notify-Doc
 
 corepack enable
 pnpm install
